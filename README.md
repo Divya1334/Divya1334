@@ -79,6 +79,8 @@ I am passionate about Artificial Intelligence, Machine Learning, Data Science, a
 ### 🤖 AI & Generative AI
 - **[AI-Powered Laptop Shopping Assistant](https://github.com/Divya1334/AI-powered-laptop-shopping-assistant.git)**  
   An AI-powered shopping assistant built using Google Gemini API, LangChain, and LangGraph to search, compare, and recommend laptops based on user requirements.
+### - **[Intelligent Multi-PDF RAG AI Agent](https://github.com/Divya1334/intelligent-multi-pdf-rag-agent.git)**  
+  An AI-powered application that allows users to upload multiple PDFs and ask questions using Retrieval-Augmented Generation (RAG), LangChain, FAISS, HuggingFace embeddings, and Google Gemini. 
 
 ### 🧠 Deep Learning & Computer Vision
 - **[Brain Hemorrhage Classification Using CNN](https://github.com/Divya1334/WEB-BASED-BRAIN-HEMMORHAGE-CLASSIFICATION-USING-CNN.git)**  

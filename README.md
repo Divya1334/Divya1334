@@ -1,4 +1,4 @@
-
+![Profile Views](https://komarev.com/ghpvc/?username=Divya1334&color=blue&style=flat)
 # Hi 👋, I'm Divya
 
 ### 🚀 AI Engineer Aspirant | Machine Learning & Data Science Enthusiast
